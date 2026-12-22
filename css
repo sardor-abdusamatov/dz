@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #141414;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  width: 600px;
+  margin: 0 auto;
+}
+
+.card {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+  border-radius: 8px;
+}
+
+.movie {
+  background: #2b1d1d;
+  color: #ffe5e5;
+}
+
+.game {
+  background: #1b2b22;
+  color: #e2fff0;
+}
+
+.person {
+  background: #1d2433;
+  color: #e5efff;
+}
+
+h2 {
+  font-size: 22px;
+  margin: 0 0 8px 0;
+}
+
+p {
+  font-size: 15px;
+  margin: 0;
+}
